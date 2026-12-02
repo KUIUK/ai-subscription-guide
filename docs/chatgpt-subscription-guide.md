@@ -1,0 +1,29 @@
+---
+title: "2026 ChatGPT Plus / Pro 会员订阅与充值指南"
+description: "ChatGPT 充值、订阅、开通 Plus：2026 ChatGPT Plus / Pro 会员订阅与充值指南，GoAIPlus 中文资料整理。"
+lang: zh-CN
+---
+
+# 2026 ChatGPT Plus / Pro 会员订阅与充值指南
+
+更新日期：2026-12-02
+
+## 如何开通
+先登录自己的 ChatGPT 账号，进入套餐或升级页面。确认所在地属于官方支持范围，核对价格、税费及账单周期，再通过官方提供的付款方式订阅。网页、Apple 和 Google Play 的购买渠道不同，续费也应在原渠道管理。
+## 选择哪种方式？
+| 方式 | 优势 | 注意事项 |
+| --- | --- | --- |
+| 官网直订 | 可直接管理账单 | 需符合官方支付条件 |
+| 官方应用内购 | 可通过应用商店管理 | 核对当地商店的订阅支持 |
+| 第三方协助 | 可能提供额外服务说明 | 非官方渠道，存在账号及履约风险 |
+优先选择官方渠道。不要向第三方提供密码、验证码、Cookie 或 Session Token，不使用虚假地区资料。
+## 常见问题
+会员不等于 API 余额；新模型发布也不意味着必须重新订阅。订阅后应回到自己的账号检查权益，而不是只看付款结果。
+官方资料：[ChatGPT 套餐](https://chatgpt.com/pricing/) · [账单管理](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform)。
+相关：[Plus 与 Pro](chatgpt-plus-vs-pro.md) · [支付失败](chatgpt-payment-failed.md)
+
+---
+
+[返回首页](../README.md) · [GoAIPlus 品牌网站](https://goaiplus.shop/)
+
+由 GoAIPlus 维护，非官方授权或独立测评。具体权益、价格及地区限制以官方为准。

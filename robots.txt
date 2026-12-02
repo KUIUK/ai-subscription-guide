@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuiuk.github.io/ai-subscription-guide/sitemap.xml

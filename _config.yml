@@ -1,0 +1,12 @@
+title: AI 会员订阅中文指南 | GoAIPlus
+description: ChatGPT、Claude、Codex、Gemini、Grok 套餐、续费与账号安全指南。
+lang: zh-CN
+url: https://kuiuk.github.io
+baseurl: /ai-subscription-guide
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
