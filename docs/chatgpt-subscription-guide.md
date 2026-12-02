@@ -17,6 +17,17 @@ lang: zh-CN
 | 官方应用内购 | 可通过应用商店管理 | 核对当地商店的订阅支持 |
 | 第三方协助 | 可能提供额外服务说明 | 非官方渠道，存在账号及履约风险 |
 优先选择官方渠道。不要向第三方提供密码、验证码、Cookie 或 Session Token，不使用虚假地区资料。
+## 购买前核对清单
+
+- 确认所在地在[官方支持地区列表](https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories)内。
+- 在账号设置查看现有套餐、自动续费及账单周期。
+- 选择与真实账单资料相符的付款方式。
+- 支付后保留订单编号，并核实会员状态。
+
+## 购买之后的管理
+
+通过网页订阅的用户可在账户账单设置中管理；通过 Apple 或 Google Play 购买的用户，应到对应应用商店查询续费与取消。更换渠道前请查看原订阅是否仍然有效。
+
 ## 常见问题
 会员不等于 API 余额；新模型发布也不意味着必须重新订阅。订阅后应回到自己的账号检查权益，而不是只看付款结果。
 官方资料：[ChatGPT 套餐](https://chatgpt.com/pricing/) · [账单管理](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform)。
