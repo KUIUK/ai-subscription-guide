@@ -3,10 +3,18 @@ description: ChatGPT Plus/Pro、GPT-6.3 Astra、Claude Code、Gemini、Grok 的�
 lang: zh-CN
 url: https://kuiuk.github.io
 baseurl: /ai-subscription-guide
-theme: jekyll-theme-cayman
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-relative-links
   - jekyll-readme-index
   - jekyll-titles-from-headings
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - scripts
+  - .github

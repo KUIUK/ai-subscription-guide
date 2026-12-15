@@ -2,7 +2,7 @@
 
 **GoAIPlus 中文 AI 会员指南**：解决选什么套餐、怎么订阅、付款失败、会员到账、续费和新模型使用等问题。
 
-[GoAIPlus 网站](https://goaiplus.shop/) ｜ [ChatGPT 充值指南](docs/chatgpt-subscription-guide.md) ｜ [Claude 订阅指南](docs/claude-subscription-guide.md) ｜ [最新 AI 动态](docs/news/README.md)
+[GoAIPlus 网站](https://goaiplus.shop/?utm_source=github&utm_medium=referral&utm_campaign=ai_subscription_guide) ｜ [ChatGPT 充值指南](docs/chatgpt-subscription-guide.md) ｜ [Claude 订阅指南](docs/claude-subscription-guide.md) ｜ [最新 AI 动态](docs/news/README.md)
 
 > 资料核对：2026-12-15。由 GoAIPlus 维护，包含品牌推广链接，并非独立第三方评测或 OpenAI、Anthropic、Google、xAI 的官方项目。本轮核对官方公开资料，未实际购买或测试第三方履约。功能、价格及资格随账号、地区和开放进度而变化。
 
@@ -165,6 +165,10 @@ Google AI 订阅可能涉及 Gemini 模型、存储和 Google 应用权益；Gro
 | 其他 AI | [Gemini](docs/gemini-guide.md) · [Grok](docs/grok-guide.md) |
 | 产品动态 | [全部动态](docs/news/README.md) · [GPT-6.3 Astra](docs/news/gpt-6-3-astra-guide.md) · [Chat 与 Work 合并](docs/news/chat-work-unified.md) |
 | 安全 | [第三方平台评估](docs/ai-subscription-platform.md) · [账号安全](docs/account-security.md) |
+
+## GoAIPlus 网站界面与截图
+
+[查看公开页面截图及采集状态](assets/screenshots/README.md)。截图仅记录公开界面，不代表实测购买或到账；商品、价格和条款可能变化。
 
 ## 关于 GoAIPlus
 

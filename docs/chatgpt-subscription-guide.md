@@ -4,6 +4,15 @@ description: "ChatGPT 充值、订阅、开通 Plus：2026 ChatGPT Plus / Pro �
 lang: zh-CN
 last_reviewed: 2026-12-15
 tags: [ChatGPT, ChatGPT Plus, 会员订阅, GPT-6.3 Astra]
+faq:
+  - question: "ChatGPT 充值后为什么没有立即显示会员？"
+    answer: "先核对登录账号、原购买渠道和实际付款状态，再查看官方账单；若仍不一致，请联系原渠道支持。"
+  - question: "ChatGPT 会员与 API 费用是否相同？"
+    answer: "ChatGPT 订阅和 API 分开计费，符合条件的专项福利需按官方说明激活。"
+  - question: "已有 Plus 是否需要因 GPT-6.3 Astra 发布重新购买？"
+    answer: "不需要仅因模型发布而重复购买；请先检查实际账号的模型开放状态、使用额度和现有会员期限。"
+  - question: "第三方充值能否改变服务支持地区？"
+    answer: "不能。付款或订阅不会改变官方支持地区、账号资格或服务条款。"
 ---
 
 # 2026 ChatGPT Plus / Pro 会员订阅与充值指南
@@ -53,6 +62,27 @@ tags: [ChatGPT, ChatGPT Plus, 会员订阅, GPT-6.3 Astra]
 ## GoAIPlus 商品信息
 
 本项目由 [GoAIPlus](https://goaiplus.shop/) 维护。网站商品信息、价格和售后规则以当时页面为准，第三方服务不能代替官方账号资格判断；本轮未实际付款验证。
+
+
+## 订阅 FAQ
+
+### ChatGPT 充值后为什么没有立即显示会员？
+
+先核对登录账号、原购买渠道和实际付款状态，再查看官方账单；若仍不一致，请联系原渠道支持。
+
+### ChatGPT 会员与 API 费用是否相同？
+
+ChatGPT 订阅和 API 分开计费，符合条件的专项福利需按官方说明激活。
+
+### 已有 Plus 是否需要因 GPT-6.3 Astra 发布重新购买？
+
+不需要仅因模型发布而重复购买；请先检查实际账号的模型开放状态、使用额度和现有会员期限。
+
+### 第三方充值能否改变服务支持地区？
+
+不能。付款或订阅不会改变官方支持地区、账号资格或服务条款。
+
+[GoAIPlus 公开页面截图记录](../assets/screenshots/README.md)
 
 ---
 
