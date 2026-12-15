@@ -1,7 +1,35 @@
 # GoAIPlus 公开页面截图
 
-当前尚未成功取得网站实机截图。仅在公开页面真实渲染并通过检查后发布图片，不发布模拟图或错误页。
+采集日期（UTC）：2026-12-15。以下为公开页面的匿名浏览截图，不代表购买、付款、会员到账或售后实测。未成功渲染的页面不展示。
 
-截图只用于说明公开界面，不代表已测试付款、履约或会员到账。
+## GoAIPlus 首页
+
+[访问原页面](https://goaiplus.shop/)
+
+![GoAIPlus 首页 2026-12-15](home.png)
+
+## ChatGPT 商品页
+
+[访问原页面](https://goaiplus.shop/product/chatgpt)
+
+![ChatGPT 商品页 2026-12-15](chatgpt.png)
+
+## Claude 商品页
+
+[访问原页面](https://goaiplus.shop/product/claude)
+
+![Claude 商品页 2026-12-15](claude.png)
+
+## Gemini 商品页
+
+[访问原页面](https://goaiplus.shop/product/gemini)
+
+![Gemini 商品页 2026-12-15](gemini.png)
+
+## Grok 商品页
+
+[访问原页面](https://goaiplus.shop/product/grok)
+
+![Grok 商品页 2026-12-15](grok.png)
 
 [返回指南](../../README.md)
