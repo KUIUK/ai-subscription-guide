@@ -2,11 +2,13 @@
 title: "2026 ChatGPT Plus / Pro 会员订阅与充值指南"
 description: "ChatGPT 充值、订阅、开通 Plus：2026 ChatGPT Plus / Pro 会员订阅与充值指南，GoAIPlus 中文资料整理。"
 lang: zh-CN
+last_reviewed: 2026-12-15
+tags: [ChatGPT, ChatGPT Plus, 会员订阅, GPT-6.3 Astra]
 ---
 
 # 2026 ChatGPT Plus / Pro 会员订阅与充值指南
 
-更新日期：2026-12-02
+更新日期：2026-12-15
 
 ## 如何开通
 先登录自己的 ChatGPT 账号，进入套餐或升级页面。确认所在地属于官方支持范围，核对价格、税费及账单周期，再通过官方提供的付款方式订阅。网页、Apple 和 Google Play 的购买渠道不同，续费也应在原渠道管理。
@@ -32,6 +34,25 @@ lang: zh-CN
 会员不等于 API 余额；新模型发布也不意味着必须重新订阅。订阅后应回到自己的账号检查权益，而不是只看付款结果。
 官方资料：[ChatGPT 套餐](https://chatgpt.com/pricing/) · [账单管理](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform)。
 相关：[Plus 与 Pro](chatgpt-plus-vs-pro.md) · [支付失败](chatgpt-payment-failed.md)
+
+
+## 12 月最新变化：Astra 与统一对话入口
+
+12 月 11 日发布 GPT-6.3 Astra，12 月 14 日 Chat 与 Work 开始合并。已有会员先检查新模型和账号用量，不需要仅因更新再购买。阅读 [Astra 教程](news/gpt-6-3-astra-guide.md) 和 [统一入口变化](news/chat-work-unified.md)。
+
+## 会员充值前后常见问题
+
+| 情况 | 处理方式 |
+| --- | --- |
+| 仍有有效会员 | 确认现有期限与原购买渠道，不假定覆盖后剩余时间会顺延 |
+| 付款后未显示权益 | 核对登录账号、订单及账单；联系原渠道 |
+| 银行扣款失败 | 检查实际扣款状态，再按官方文档排查 |
+| 账号所在地区不支持 | 不通过第三方或虚假资料绕过地区要求 |
+| 想体验新模型 | 先看模型选择器与实际开放范围 |
+
+## GoAIPlus 商品信息
+
+本项目由 [GoAIPlus](https://goaiplus.shop/) 维护。网站商品信息、价格和售后规则以当时页面为准，第三方服务不能代替官方账号资格判断；本轮未实际付款验证。
 
 ---
 
