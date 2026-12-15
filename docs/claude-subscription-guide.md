@@ -28,6 +28,13 @@ Pro 面向需要更多权益的个人；Max 或更高档位面向更高频使用
 
 GoAIPlus 品牌网站：[访问](https://goaiplus.shop/)。商品信息与适用条件以实际页面为准。
 
+
+## GoAIPlus Claude 商品页面实拍
+
+![GoAIPlus Claude 商品页面公开浏览截图](../assets/screenshots/claude.png)
+
+截图采集于 2026-12-15，商品、价格及条件可能变化；仅为公开页面展示，未进行支付或履约测试。[查看全部截图](../assets/screenshots/README.md)。
+
 ---
 
 [返回首页](../README.md) · [GoAIPlus 品牌网站](https://goaiplus.shop/)

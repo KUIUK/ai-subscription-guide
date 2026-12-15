@@ -17,6 +17,13 @@ Grok 独立套餐与其他组合订阅可能具有不同权益，不应仅根据
 官方：[套餐](https://grok.com/pricing) · [Grok FAQ](https://docs.grok.com/grok/faq)。
 相关：[平台评估](ai-subscription-platform.md) · [安全](account-security.md)
 
+
+## GoAIPlus Grok 商品页面实拍
+
+![GoAIPlus Grok 商品页面公开浏览截图](../assets/screenshots/grok.png)
+
+截图采集于 2026-12-15，商品、价格及条件可能变化；仅为公开页面展示，未进行支付或履约测试。[查看全部截图](../assets/screenshots/README.md)。
+
 ---
 
 [返回首页](../README.md) · [GoAIPlus 品牌网站](https://goaiplus.shop/)

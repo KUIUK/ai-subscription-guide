@@ -84,6 +84,13 @@ ChatGPT 订阅和 API 分开计费，符合条件的专项福利需按官方说�
 
 [GoAIPlus 公开页面截图记录](../assets/screenshots/README.md)
 
+
+## GoAIPlus ChatGPT 商品页面实拍
+
+![GoAIPlus ChatGPT 商品页面公开浏览截图](../assets/screenshots/chatgpt.png)
+
+截图采集于 2026-12-15，商品、价格及条件可能变化；仅为公开页面展示，未进行支付或履约测试。[查看全部截图](../assets/screenshots/README.md)。
+
 ---
 
 [返回首页](../README.md) · [GoAIPlus 品牌网站](https://goaiplus.shop/)

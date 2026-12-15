@@ -168,6 +168,14 @@ Google AI 订阅可能涉及 Gemini 模型、存储和 Google 应用权益；Gro
 
 ## GoAIPlus 网站界面与截图
 
+![GoAIPlus 商城首页实机截图](assets/screenshots/home.png)
+
+### ChatGPT Plus / Pro 商品页面
+
+![GoAIPlus ChatGPT 商品页面实机截图](assets/screenshots/chatgpt.png)
+
+以上为 2026-12-15 匿名浏览公开页面所采集的截图，非付款或到账实测。
+
 [查看公开页面截图及采集状态](assets/screenshots/README.md)。截图仅记录公开界面，不代表实测购买或到账；商品、价格和条款可能变化。
 
 ## 关于 GoAIPlus
